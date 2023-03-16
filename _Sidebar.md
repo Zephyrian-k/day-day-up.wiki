@@ -1,0 +1,1 @@
+https://github.com/hub-carastes/study-daily.wiki.git
